@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* 移除导致冲突的全局标签样式，让 DaisyUI 掌控组件视觉 */
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em var(--color-primary));
+  transform: scale(1.1);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: all 0.75s;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
